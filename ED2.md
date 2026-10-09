@@ -54,3 +54,18 @@
 | 6 | Music/Mantra playback | Preloaded chants | Bluetooth speaker | SD card storage | Online streaming | Multiple language audio |
 | 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature control |
 
+
+
+
+
+### Concept Design
+
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|:----------:|--------------|-----------|-----------|-----------|-----------|-----------|
+| 1 | Starting/Stopping and Indication | Manual press button | Mobile app control | Voice command | Remote control | Touch sensor |
+| 2 | Controlling | Microcontroller | Wireless module | Voice recognition | Timer | Arduino Nano |
+| 3 | Rotation handling | Geared motor | Servo motor | Stepper motor | Belt and pulley drive | Gear-and-ring drive |
+| 4 | Poojari lighting | LED diya / lamp | Electric flame | Oil lamp | LED light plate | RGB Diya Light |
+| 5 | Aarti plate handling | Traditional plate | Rotating plate | Detachable plate | Smart heating plate | Lock-and-release mechanism |
+| 6 | Music/Mantra playback | Preloaded chants | Bluetooth speaker | SD card storage | Online streaming | Multiple-language audio |
+| 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature sensor |

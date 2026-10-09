@@ -32,3 +32,21 @@
     <tr><td>20</td><td>It runs for 3hrs on 1 charging</td><td></td></tr>
   </tbody>
 </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

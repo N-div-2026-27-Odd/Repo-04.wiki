@@ -69,3 +69,11 @@
 | 5 | Aarti plate handling | Traditional plate | Rotating plate | Detachable plate | Smart heating plate | Lock-and-release mechanism |
 | 6 | Music/Mantra playback | Preloaded chants | Bluetooth speaker | SD card storage | Online streaming | Multiple-language audio |
 | 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature sensor |
+
+
+
+
+
+
+
+<img width="503" height="335" alt="image" src="https://github.com/user-attachments/assets/fd1defa8-92d9-4940-a10e-718f95dd41ff" />

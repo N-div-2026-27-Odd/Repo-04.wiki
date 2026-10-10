@@ -25,9 +25,13 @@
 
 ---
 ## Problem Definition
-1.Objectives
+## 1.Objectives
 Design a Poojari Bot to automate the traditional aarti process, reduce human effort, and provide a safe, convenient, and reliable worship experience while preserving traditional practices.
-2.Functions
+
+
+## 2.Functions
 Design a Poojari Bot that performs aarti plate rotation, diya lighting, bell ringing, and mantra playback, with speed control, start/pause/stop functions, and detachable plate handling.
-3.Constraints
+
+
+## 3.Constraints
 Design a Poojari Bot that is compact, lightweight, portable, rechargeable, and cost-effective, ensuring safe operation, stable rotation, proper spacing between the bell and aarti plate, and the use of easily available components.

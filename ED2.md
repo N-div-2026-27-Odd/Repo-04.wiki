@@ -1,39 +1,30 @@
 <h1>TEAM Number - 4 </h1>
-## Activity 1
 
 
-<table>
-  <thead>
-    <tr><th colspan="3">Activity 1</th></tr>
-    <tr>
-      <th>TEAM5</th>
-      <th>Functions from User Perspective</th>
-      <th>Functions from Designer Perspective</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>1</td><td>Performs basic aarti automatically</td><td>Controls the series of operations</td></tr>
-    <tr><td>2</td><td>Lights the diya safely</td><td>Motor mechanism rotates the diya</td></tr>
-    <tr><td>3</td><td>Rings the bell during puja</td><td>Bell ringing mechanism operates the bell automatically</td></tr>
-    <tr><td>4</td><td>Detects the person or obstacle</td><td>IR/ultrasonic sensor detects the obstacles automatically</td></tr>
-    <tr><td>5</td><td>Indicates when puja starts and ends</td><td>Uses LEDs or Buzzer to indicate the start or end of puja</td></tr>
-    <tr><td>6</td><td>Stops the puja whenever needed</td><td>Controller interrupts the operation through stop/manual override input</td></tr>
-    <tr><td>7</td><td>Operates without continuous handling</td><td>Locking or sloth mechanism provides secure attachment</td></tr>
-    <tr><td>8</td><td></td><td>Automates the puja sequence using microcontroller</td></tr>
-    <tr><td>9</td><td>Indicates low battery</td><td>Uses a battery voltage sensor to monitor battery</td></tr>
-    <tr><td>10</td><td>Indicates over heating or weight</td><td>Temp and weight sensors monitor over heating</td></tr>
-    <tr><td>11</td><td>Voice recognition</td><td>Microphone and voice recognition module detects the voice commands</td></tr>
-    <tr><td>12</td><td>Runs smoothly</td><td>The motor and mechanical linkage provides control movement</td></tr>
-    <tr><td>13</td><td>Automatically starts puja at a selected time</td><td>Timer/RTC module starts the puja at programmed time</td></tr>
-    <tr><td>14</td><td>It should be rechargeable</td><td>Rechargeable battery and charging circuit provide power</td></tr>
-    <tr><td>15</td><td>Provides countdown before puja starts</td><td>Timer module provides countdown before starting puja</td></tr>
-    <tr><td>16</td><td>Muhrat reminders</td><td>RTC/Timer module provides murtha timer</td></tr>
-    <tr><td>17</td><td>Plays aarti</td><td>Speaker module receives audio output from the control system</td></tr>
-    <tr><td>18</td><td>Bluetooth connection</td><td>Bluetooth communication module connects with phone or laptop</td></tr>
-    <tr><td>19</td><td>Budget friendly</td><td>Uses low costs, easily available components to reduce the cost</td></tr>
-    <tr><td>20</td><td>It runs for 3hrs on 1 charging</td><td></td></tr>
-  </tbody>
-</table>
+### Activity 1
+
+| TEAM5 | Functions from User Perspective | Functions from Designer Perspective |
+|:---:|---|---|
+| 1 | Performs basic aarti automatically | Controls the series of operations |
+| 2 | Lights the diya safely | Motor mechanism rotates the diya |
+| 3 | Rings the bell during puja | Bell ringing mechanism operates the bell automatically |
+| 4 | Detects the person or obstacle | IR/ultrasonic sensor detects the obstacles automatically |
+| 5 | Indicates when puja starts and ends | Uses LEDs or Buzzer to indicate the start or end of puja |
+| 6 | Stops the puja whenever needed | Controller interrupts the operation through stop/manual override input |
+| 7 | Operates without continuous handling | Locking or sloth mechanism provides secure attachment |
+| 8 | | Automates the puja sequence using microcontroller |
+| 9 | Indicates low battery | Uses a battery voltage sensor to monitor battery |
+| 10 | Indicates over heating or weight | Temp and weight sensors monitor over heating |
+| 11 | Voice recognition | Microphone and voice recognition module detects the voice commands |
+| 12 | Runs smoothly | The motor and mechanical linkage provides control movement |
+| 13 | Automatically starts puja at a selected time | Timer/RTC module starts the puja at programmed time |
+| 14 | It should be rechargeable | Rechargeable battery and charging circuit provide power |
+| 15 | Provides countdown before puja starts | Timer module provides countdown before starting puja |
+| 16 | Muhrat reminders | RTC/Timer module provides murtha timer |
+| 17 | Plays aarti | Speaker module receives audio output from the control system |
+| 18 | Bluetooth connection | Bluetooth communication module connects with phone or laptop |
+| 19 | Budget friendly | Uses low costs, easily available components to reduce the cost |
+| 20 | It runs for 3hrs on 1 charging | |
 
 
 
@@ -75,7 +66,7 @@
 
 
 
-
+### FUNCTION TREE
 
 
 <img width="503" height="335" alt="image" src="https://github.com/user-attachments/assets/fd1defa8-92d9-4940-a10e-718f95dd41ff" />

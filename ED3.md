@@ -25,7 +25,6 @@
 | *Total* | | 0 | 5 | 7 | 4 | 6 |
 
 
-### Task 3 : Justification for the scores given
 
 ### Task 3: Justification for the scores given
 

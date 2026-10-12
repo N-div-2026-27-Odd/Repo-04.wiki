@@ -49,3 +49,30 @@
 | 4 | Protablity | 6 | Additional components may make transportation difficult. |
 | 4 | Use of standard parts | 8 | Standard-part usage is assumed to be similar to the datum. |
 | 4 | Cost | 6 | Additional components may increase the overall cost. |
+
+
+
+
+### CONCEPT DESIGNS : 
+
+
+
+# Concept 1
+<img width="547" height="651" alt="image" src="https://github.com/user-attachments/assets/231af504-62fb-494f-bfeb-eca273f062b1" />
+
+# Concept 2
+<img width="617" height="463" alt="image" src="https://github.com/user-attachments/assets/236b92c0-2cce-429e-aa95-cdcb83c2efe1" />
+
+
+# Concept 3
+
+<img width="747" height="653" alt="image" src="https://github.com/user-attachments/assets/e38e4c16-4150-4f58-a8de-df90862c66a0" />
+
+
+
+# Concept 4
+
+<img width="807" height="608" alt="image" src="https://github.com/user-attachments/assets/70f393b5-6ccb-4c08-a630-558e483cd85c" />
+
+
+#

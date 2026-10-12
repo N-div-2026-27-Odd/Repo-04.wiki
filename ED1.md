@@ -13,7 +13,12 @@
 
 
 
-## Activity1:
+
+# PERTINENT INFORMATION:
+
+
+
+# Activity1:
 
 | # | Questions | Answers | Objective | Functions | Constraint |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -39,7 +44,7 @@
 | **20** | What is the battery backup? | Approximately 2–3 hours, depending on usage. |  |  | yes |
 
 ---
-## Problem Definition
+# Problem Definition
 ## 1.Objectives
 Design a Poojari Bot to automate the traditional aarti process, reduce human effort, and provide a safe, convenient, and reliable worship experience while preserving traditional practices.
 

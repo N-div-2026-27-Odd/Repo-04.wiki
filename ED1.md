@@ -1,8 +1,6 @@
-# TEAM Number - 4 
 
 
-
-# TEAM INFORMATION:
+# TEAM INFORMATION (4):
 | SL.NO. | NAME | USN | Email |
 | ----- | ----- | ----- | ----- |
 | 1 | Harshawardhan Shirke| 01fe26bbt044 | 01fe26bbt044@kletech.ac.in |

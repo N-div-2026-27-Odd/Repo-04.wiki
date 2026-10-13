@@ -1,32 +1,5 @@
-### Task 1: Assign weights to the objectives
 
-| Objectives | Weights |
-|------------|:-------:|
-| Safety | 9 |
-| Ease of use | 7 |
-| Portability | 5 |
-| Use of standard | 6 |
-| Cost | 6 |
-
-
-
-
-### Task 2: Write Pugh chart for the 4 alternative designs shown in figures
-
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| Safety | 9 | Datum | + | + | - | + |
-| Ease of use | 7 | Datum | + | + | 0 | 0 |
-| Portability | 5 | Datum | 0 | + | - | + |
-| Use of standard parts | 6 | Datum | + | + | 0 | + |
-| Cost | 6 | Datum | 0 | + | - | + |
-| *Score (+)* | | 0 | 5 | 7 | 4 | 6 |
-| *Score (-)* | | 0 | 0 | 0 | 0 | 0 |
-| *Total* | | 0 | 5 | 7 | 4 | 6 |
-
-
-
-### Task 3: Justification for the scores given
+### 5.1: Justification for the scores given:
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |:---:|---|:---:|---|
@@ -58,30 +31,41 @@
 
 
 
+### 5.3 PRODUCT ARCHITECTURE 
 
-### CONCEPT DESIGNS : 
+### Task 1: Assign weights to the objectives
 
-
-
-# Concept 1
-<img width="547" height="651" alt="image" src="https://github.com/user-attachments/assets/231af504-62fb-494f-bfeb-eca273f062b1" />
-
-# Concept 2
-<img width="617" height="463" alt="image" src="https://github.com/user-attachments/assets/236b92c0-2cce-429e-aa95-cdcb83c2efe1" />
-
-
-# Concept 3
-
-<img width="747" height="653" alt="image" src="https://github.com/user-attachments/assets/e38e4c16-4150-4f58-a8de-df90862c66a0" />
+| Objectives | Weights |
+|------------|:-------:|
+| Safety | 9 |
+| Ease of use | 7 |
+| Portability | 5 |
+| Use of standard | 6 |
+| Cost | 6 |
 
 
 
-# Concept 4
 
-<img width="807" height="608" alt="image" src="https://github.com/user-attachments/assets/70f393b5-6ccb-4c08-a630-558e483cd85c" />
+### Task 2: Write Pugh chart for the 4 alternative designs shown in figures
+
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Safety | 9 | Datum | + | + | - | + |
+| Ease of use | 7 | Datum | + | + | 0 | 0 |
+| Portability | 5 | Datum | 0 | + | - | + |
+| Use of standard parts | 6 | Datum | + | + | 0 | + |
+| Cost | 6 | Datum | 0 | + | - | + |
+| *Score (+)* | | 0 | 5 | 7 | 4 | 6 |
+| *Score (-)* | | 0 | 0 | 0 | 0 | 0 |
+| *Total* | | 0 | 5 | 7 | 4 | 6 |
 
 
-# Concept 5
 
-<img width="533" height="767" alt="image" src="https://github.com/user-attachments/assets/fae96faf-0ad9-4a88-a6c8-eadb747ce67b" />
+
+
+
+
+
+
+
 

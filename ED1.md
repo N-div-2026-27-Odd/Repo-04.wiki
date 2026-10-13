@@ -100,6 +100,23 @@ Poojari Bot demonstrates how robotics and automation can be applied to tradition
 * Bluetooth control: [https://www.youtube.com/results?search_query=Arduino+Bluetooth+controlled+robot](https://www.youtube.com/results?search_query=Arduino+Bluetooth+controlled+robot)
 
 
+## EXPENSES
+
+### Poojari Bot: Budget (approx.)
+
+| Item                | ₹           |
+|---------------------|-------------|
+| MDF/Acrylic frame   | 300–500     |
+| Arduino/ESP32       | 400–800     |
+| Stepper + driver    | 700–1,000   |
+| Mic module          | 300–500     |
+| SD card module      | 150–300     |
+| Battery 12V 7Ah     | 600–900     |
+| Wheels (4)          | 200–400     |
+| Wiring/switches     | 150–300     |
+| Brass plate + lamp  | 300–600     |
+| *Total*           | *3,700–5,000* |
+
 
 
 # Activity1:

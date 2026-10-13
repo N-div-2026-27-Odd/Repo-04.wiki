@@ -4,7 +4,7 @@ This master index directory contains the foundational engineering design documen
 
 [Team Information : Members](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/TEAM-INFORMATION-%E2%80%904)
 
-[Market Research : (Existing products)](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/PERTINENT-INFORMATION)
+[Market Research : (Existing products)](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/00.ED-WORKSHEET)
 
 [ED-1 Worksheet: Problem Definition and Market Research](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/ED1)
 

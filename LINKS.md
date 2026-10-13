@@ -2,7 +2,7 @@ Google Sheets Documentation Link](https://github.com/N-div-2026-27-Odd/Repo-04/w
 
 This master index directory contains the foundational engineering design documentation for your project. Please navigate through the links below to access the specific worksheets for Review 1.
 
-[Team Information : Members](Information)
+[Team Information : Members](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/TEAM-INFORMATION-%E2%80%904)
 
 [Market Research : (Existing products)](Research)
 

@@ -30,16 +30,16 @@
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |:---:|---|:---:|---|
-| 1 | Safety | 6 | Used as the reference design for comparison. |
-| 1 | Ease of use | 8 | Provides the basic operation of the Poojari Bot. |
-| 1 | Portability | 7 | Considered the standard for portability comparison. |
-| 1 | Use of standard parts | 9 | Serves as the reference for component selection. |
-| 1 | Cost | 8 | Used as the baseline for cost comparison. |
-| 2 | Safety | Datum | Obstacle detection can improve safety when it works reliably. |
-| 2 | Ease of use | Datum | Automated operation reduces manual effort. |
-| 2 | Portability | Datum | Portability is similar to the datum design. |
-| 2 | Use of standard parts | Datum | Uses readily available standard components. |
-| 2 | Cost | Datum | The overall cost is assumed to be similar to the datum. |
+| 1 | Safety | Datum | Used as the reference design for comparison. |
+| 1 | Ease of use | Datum | Provides the basic operation of the Poojari Bot. |
+| 1 | Portability | Datum | Considered the standard for portability comparison. |
+| 1 | Use of standard parts | Datum | Serves as the reference for component selection. |
+| 1 | Cost | Datum | Used as the baseline for cost comparison. |
+| 2 | Safety | 6 | Obstacle detection can improve safety when it works reliably. |
+| 2 | Ease of use | 8 | Automated operation reduces manual effort. |
+| 2 | Portability | 7 | Portability is similar to the datum design. |
+| 2 | Use of standard parts | 9 | Uses readily available standard components. |
+| 2 | Cost | 8 | The overall cost is assumed to be similar to the datum. |
 | 3 | Safety | 8 | A controlled mechanism can improve safe operation. |
 | 3 | Ease of use | 9 | Simple controls make operation easier. |
 | 3 | Portability | 7 | Its compact design makes it easier to transport. |

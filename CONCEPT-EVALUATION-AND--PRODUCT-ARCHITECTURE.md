@@ -61,7 +61,9 @@
 
 
 
+### 5.4 FUNCTION CLUSTERING:
 
+<img width="917" height="727" alt="image" src="https://github.com/user-attachments/assets/b997780b-7813-45d5-af5e-9034d0297dd4" />
 
 
 

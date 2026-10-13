@@ -10,6 +10,6 @@ This master index directory contains the foundational engineering design documen
 
 [ED-2 Worksheet: Morphological Chart and Concept Sketches](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/ED2)
 
-[ED-3 Worksheet: Pugh Decision Matrix and Scoring Justification]()
+[ED-3 Worksheet: Pugh Decision Matrix and Scoring Justification](https://github.com/N-div-2026-27-Odd/Repo-04/wiki/ED3)
 
 [ED-4 Worksheet: Function Clustering and Subsystem Interactions]()

@@ -57,3 +57,32 @@
 | 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature sensor |
 
 
+### CONCEPT DESIGNS : 
+
+
+
+# DESIGN 1
+<img width="547" height="651" alt="image" src="https://github.com/user-attachments/assets/231af504-62fb-494f-bfeb-eca273f062b1" />
+
+# DESIGN 2
+<img width="617" height="463" alt="image" src="https://github.com/user-attachments/assets/236b92c0-2cce-429e-aa95-cdcb83c2efe1" />
+
+
+# DESIGN 3
+
+<img width="747" height="653" alt="image" src="https://github.com/user-attachments/assets/e38e4c16-4150-4f58-a8de-df90862c66a0" />
+
+
+
+# DESIGN 4
+
+<img width="807" height="608" alt="image" src="https://github.com/user-attachments/assets/70f393b5-6ccb-4c08-a630-558e483cd85c" />
+
+
+# DESIGN 5
+
+<img width="533" height="767" alt="image" src="https://github.com/user-attachments/assets/fae96faf-0ad9-4a88-a6c8-eadb747ce67b" />
+
+
+
+

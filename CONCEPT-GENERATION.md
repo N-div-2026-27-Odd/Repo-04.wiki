@@ -1,7 +1,5 @@
-<h1>TEAM Number - 4 </h1>
 
-
-### Activity 1
+### 4.1 ESTABLISHING FUNCTIONS:
 
 | TEAM5 | Functions from User Perspective | Functions from Designer Perspective |
 |:---:|---|---|
@@ -27,15 +25,13 @@
 | 20 | It runs for 3hrs on 1 charging | |
 
 
+### 4.2 FUNCTION TREE
 
 
+<img width="503" height="335" alt="image" src="https://github.com/user-attachments/assets/fd1defa8-92d9-4940-a10e-718f95dd41ff" />
 
 
-
-
-
-
-### Activity 3: Morphological Chart
+### 4.3 Morphological Chart:
 
 | # | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5 |
 |---|--------------|---------|---------|---------|---------|---------|
@@ -48,10 +44,7 @@
 | 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature control |
 
 
-
-
-
-### Concept Design
+### 4.4 CONCEPT DESIGN:
 
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 |:----------:|--------------|-----------|-----------|-----------|-----------|-----------|
@@ -64,9 +57,3 @@
 | 7 | Safety and Monitoring | Pressure sensor | Obstacle detection | Emergency stop button | Overload protection | Temperature sensor |
 
 
-
-
-### FUNCTION TREE
-
-
-<img width="503" height="335" alt="image" src="https://github.com/user-attachments/assets/fd1defa8-92d9-4940-a10e-718f95dd41ff" />

@@ -70,9 +70,7 @@
 | 10 | Motor pulley | 1 | steel / aluminium | Ø10 x 8, bore Ø2 | 130 |
 | 11 | SPST rocker switch | 1 | Plastic, 3 A rating | Cutout 21 x 15 | 15 |
 | 12 | Wire | 1 set | 22 AWG, copper, insulated | ~300 long | 50 |
-| 13 | Diode D1 | 1 | 1N4007 | Axial, ~5 x 2.5 | 3 |
-| 14 | Capacitor C1 (optional) | 1 | 100 nF ceramic | Disc, ~5 | 3 |
-| 15 | Screws / glue | as needed | M3 screws, wood glue | Various | 30 |
+| 13 | Screws / glue | as needed | M3 screws, wood glue | Various | 30 |
 | | **Total (approx.)** | | | | **411** |
 
 

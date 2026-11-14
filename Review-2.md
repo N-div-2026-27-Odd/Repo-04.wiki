@@ -29,18 +29,38 @@
 <img width="573" height="791" alt="image" src="https://github.com/user-attachments/assets/d9f6f53f-1200-4483-bf25-081f04dc6d2c" />
 
 
+## 3. 3D Parts 
+
+
+<img width="681" height="432" alt="image" src="https://github.com/user-attachments/assets/a86934f3-d8cb-402d-8208-9d9bdd271fa0" />
+<img width="968" height="496" alt="image" src="https://github.com/user-attachments/assets/6e35537a-a016-4ea9-86ac-9a2dd130cd1e" />
+<img width="917" height="511" alt="image" src="https://github.com/user-attachments/assets/c194dec8-9b33-4da3-8222-16d635554478" />
+<img width="997" height="776" alt="image" src="https://github.com/user-attachments/assets/1b86029a-b8a7-4ed2-86c6-cd6f1eb2b39a" />
+<img width="680" height="566" alt="image" src="https://github.com/user-attachments/assets/ed97310c-ff6e-4d92-af29-4d471e50eb44" />
+<img width="937" height="723" alt="image" src="https://github.com/user-attachments/assets/a906379b-527b-477b-9c08-a3b936430d4f" />
+<img width="675" height="462" alt="image" src="https://github.com/user-attachments/assets/9e753c65-1918-442d-a042-f70a5a6211f7" />
+<img width="806" height="438" alt="image" src="https://github.com/user-attachments/assets/87a7abf2-df95-497d-b3cc-a0045d39bcde" />
+<img width="1136" height="581" alt="image" src="https://github.com/user-attachments/assets/27290119-40b1-4656-83b5-40aa73b06e99" />
+<img width="862" height="722" alt="image" src="https://github.com/user-attachments/assets/8d42539c-eda5-4980-bffe-5039c1e8e853" />
+<img width="825" height="391" alt="image" src="https://github.com/user-attachments/assets/fdb1fde4-3d8a-4ed1-980c-6fa4a474fb9e" />
+<img width="1082" height="692" alt="image" src="https://github.com/user-attachments/assets/71e088d1-d481-4bee-84da-c9c50187eb03" />
+<img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/8f9124da-70a8-4b27-97ef-c472804216e6" />
+<img width="571" height="410" alt="image" src="https://github.com/user-attachments/assets/d27aaf63-0d00-49ee-8da7-746f29920ee1" />
+<img width="653" height="440" alt="image" src="https://github.com/user-attachments/assets/8e79a828-48f3-4545-b527-5a408b5b86ee" />
+<img width="857" height="536" alt="image" src="https://github.com/user-attachments/assets/374d63cc-5b07-4e5b-9782-4e4297873b9c" />
+<img width="385" height="285" alt="image" src="https://github.com/user-attachments/assets/006f9742-d206-4883-a492-3d738789c938" />
 
 
 
 
 
 
-## 3. Flowcharts
+## 4. Flowcharts
 
 <img width="966" height="971" alt="image" src="https://github.com/user-attachments/assets/bc839149-12db-488f-8b16-05b93cc1d2d8" />
 
 
-## 4. Circuit Diagram
+## 5. Circuit Diagram
 
 <img width="1137" height="601" alt="image" src="https://github.com/user-attachments/assets/cddf5c7d-3174-4023-8990-225f8c0cb641" />
 
@@ -52,7 +72,7 @@
 
 
 
-## Electronic components required
+## 6. Electronic components required
 
 | Component | Spec | Qty |
 |-----------|------|-----|

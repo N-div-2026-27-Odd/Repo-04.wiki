@@ -58,18 +58,18 @@
 
 | # | Part | Qty | Material / specification | Key size / dimensions (mm) | Est. cost (Rs.) |
 |---|------|-----|--------------------------|----------------------------|-----------------|
-| 1 | Base board | 1 | Plywood / MDF | 300 x 200 x 12 | 60 |
-| 2 | Plastic container (drum) | 1 | Plastic jar / box | Ø100 x 110 tall | 40 |
-| 3 | Wooden stand | 1 set | Pine / plywood, 20 x 20 section | Post 150, arm 100, brace ~70, foot 60x40x12 | 50 |
-| 4 | Drumsticks | 2 | Wooden dowel | Ø5 x 150 | 20 |
-| 5 | DC motor | 1 | 3-6 V hobby motor | Body Ø24 x 30, shaft Ø2 x 10 | 60 |
+| 1 | Base board | 1 | Plywood / MDF | 300 x 200 x 12 | 200 |
+| 2 | Plastic container (drum) | 1 | Plastic jar / box | Ø100 x 110 tall | 150 |
+| 3 | Wooden stand | 1 set | Pine / plywood, 20 x 20 section | Post 150, arm 100, brace ~70, foot 60x40x12 | 120 |
+| 4 | Drumsticks | 2 | Wooden dowel | Ø5 x 150 | 50 |
+| 5 | DC motor | 1 | 3-6 V hobby motor | Body Ø24 x 30, shaft Ø2 x 10 | 150 |
 | 6 | Battery holder | 1 | 3 x AA plastic holder with leads | 58 x 50 x 15 | 25 |
 | 7 | AA cells | 3 | 1.5 V alkaline | Ø14.5 x 50 | 45 |
-| 8 | Rubber band / belt | 1 | Rubber | Inner Ø40 x 3 wide | 5 |
+| 8 | Rubber band / belt | 1 | Rubber | Inner Ø40 x 3 wide | 60 |
 | 9 | Cam disc | 1 | Acrylic / plywood | Ø50 x 5 | 20 |
-| 10 | Motor pulley | 1 | Plastic / aluminium | Ø10 x 8, bore Ø2 | 15 |
+| 10 | Motor pulley | 1 | steel / aluminium | Ø10 x 8, bore Ø2 | 130 |
 | 11 | SPST rocker switch | 1 | Plastic, 3 A rating | Cutout 21 x 15 | 15 |
-| 12 | Wire | 1 set | 22 AWG, copper, insulated | ~300 long | 20 |
+| 12 | Wire | 1 set | 22 AWG, copper, insulated | ~300 long | 50 |
 | 13 | Diode D1 | 1 | 1N4007 | Axial, ~5 x 2.5 | 3 |
 | 14 | Capacitor C1 (optional) | 1 | 100 nF ceramic | Disc, ~5 | 3 |
 | 15 | Screws / glue | as needed | M3 screws, wood glue | Various | 30 |

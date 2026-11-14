@@ -17,6 +17,16 @@
 ## 2. 2D Sketches
 
 
+<img width="611" height="807" alt="image" src="https://github.com/user-attachments/assets/9e94ab36-254f-48c6-9563-0e8786d7e8fe" />
+
+
+
+<img width="581" height="723" alt="image" src="https://github.com/user-attachments/assets/7b15e21f-eb60-4318-b789-bff358ce358b" />
+
+
+
+
+<img width="573" height="791" alt="image" src="https://github.com/user-attachments/assets/d9f6f53f-1200-4483-bf25-081f04dc6d2c" />
 
 
 

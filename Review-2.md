@@ -63,13 +63,15 @@
 
 ## 5. Circuit Diagram
 
-<img width="1137" height="601" alt="image" src="https://github.com/user-attachments/assets/cddf5c7d-3174-4023-8990-225f8c0cb641" />
+<img width="920" height="686" alt="image" src="https://github.com/user-attachments/assets/3b2f139e-04f2-4287-aad5-0a9acf67f87d" />
 
 
 
 
 
-<img width="1320" height="817" alt="image" src="https://github.com/user-attachments/assets/4b4691be-26fc-438e-8ec3-555b7c81307c" />
+
+<img width="866" height="737" alt="image" src="https://github.com/user-attachments/assets/c88d81b0-bd8e-4d0d-a459-42d8ffb4ae5d" />
+
 
 
 
